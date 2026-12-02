@@ -308,6 +308,9 @@ if ($_navCanPatientData && !$isPortalMessagesPage) {
 					<a href="press.php" class="nav-link <?= $isPressPage ? 'active' : '' ?>">
 						<i class="nav-icon fas fa-newspaper"></i>
 						<p><?= __('nav_press') ?></p>
+				</a>
+				</li>
+				<?php endif; ?>
 				<!-- Public testimonial videos – Issue #6 -->
 				<?php if ($_navCanAssets || $_navCanEvents): ?>
 				<li class="nav-item">
